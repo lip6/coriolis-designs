@@ -110,7 +110,7 @@ def scriptMain ( **kw ):
     rvalue = True
     try:
        #setTraceLevel( 550 )
-       #Breakpoint.setStopLevel( 99 )
+       #Breakpoint.setStopLevel( 100 )
         cell, editor = plugins.kwParseMain( **kw )
         cell = CRL.Blif.load( 'ao68000', CRL.Blif.EnforceVhdl )
        #toVhdlInterface( cell )
@@ -191,6 +191,7 @@ def scriptMain ( **kw ):
         conf.cfg.etesian.densificationMaxFactor        = 5.0
         conf.cfg.etesian.densificationNbRampSteps      = 1
         conf.cfg.etesian.densificationTargetedStrength = 0.5
+        conf.cfg.anabatic.gcell.displayMode  = 2  # Density
         conf.cfg.anabatic.searchHalo         = 2
         conf.cfg.anabatic.gcellAspectRatio   = 1.5
         conf.cfg.anabatic.globalIterations   = 30

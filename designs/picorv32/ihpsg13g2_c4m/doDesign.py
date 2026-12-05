@@ -95,10 +95,10 @@ def scriptMain ( **kw ):
         conf.cfg.katana.hTracksReservedLocal = 16
         conf.cfg.katana.vTracksReservedLocal = 15
         conf.cfg.katana.hTracksReservedMin   = 9
-        conf.cfg.katana.vTracksReservedMin   = 7
+        conf.cfg.katana.vTracksReservedMin   = 8
         conf.cfg.katana.trackFill            = 0
         conf.cfg.katana.runRealignStage      = True
-        conf.cfg.block.spareSide             = 8*conf.sliceHeight
+        conf.cfg.block.spareSide             = 10*conf.sliceHeight
         conf.editor              = editor
         conf.ioPinsInTracks      = True
         conf.useSpares           = True

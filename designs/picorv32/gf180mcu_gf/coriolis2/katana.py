@@ -29,3 +29,9 @@ from coriolis.Hurricane import DebugSession
 #DebugSession.addToTrace( katana.getCell().getNet( '$abc$32073$new_n8632' ))
 # Pb: <id:1038487 Horizontal $abc$32073$new_n8986 Metal2 [525.56um 209.16um] ...> unrouted
 #DebugSession.addToTrace( katana.getCell().getNet( '$abc$32073$new_n8986' ))
+# Post GCellsSegments rewrite.
+# Pb: <id:776132 Horizontal $abc$32073$new_n8925 Metal2 [38.92um 173.88um] [43.96um 173.88um] ...> urouted.
+#DebugSession.addToTrace( katana.getCell().getNet( '$abc$32073$new_n8925' ))
+# Pb: <id:827579 Vertical $abc$32073$new_n8317 Metal3 [373.24um 322.28um] ...> urouted
+DebugSession.addToTrace( katana.getCell().getNet( '$abc$32073$new_n8317' ))
+
