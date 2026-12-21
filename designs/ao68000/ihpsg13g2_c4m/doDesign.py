@@ -110,7 +110,7 @@ def scriptMain ( **kw ):
     rvalue = True
     try:
        #setTraceLevel( 550 )
-       #Breakpoint.setStopLevel( 100 )
+       #Breakpoint.setStopLevel( 99 )
         cell, editor = plugins.kwParseMain( **kw )
         cell = CRL.Blif.load( 'ao68000', CRL.Blif.EnforceVhdl )
        #toVhdlInterface( cell )

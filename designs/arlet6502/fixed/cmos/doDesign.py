@@ -44,7 +44,7 @@ def scriptMain ( **kw ):
         cell = CRL.Blif.load( 'arlet6502', CRL.Blif.EnforceVhdl )
         if editor:
             editor.setCell( cell ) 
-            editor.setDbuMode( DbU.StringModePhysical )
+            editor.setDbuMode( DbU.StringModeSymbolic )
         ioPadsSpec = [ (IoPin.WEST , None, 'di_0'       , 'di(0)'  , 'di(0)'  )
                      , (IoPin.WEST , None, 'di_1'       , 'di(1)'  , 'di(1)'  )
                      , (IoPin.WEST , None, 'di_2'       , 'di(2)'  , 'di(2)'  )

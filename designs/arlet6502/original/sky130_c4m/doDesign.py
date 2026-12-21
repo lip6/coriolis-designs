@@ -40,7 +40,7 @@ def scriptMain ( **kw ):
 
     try:
        #setTraceLevel( 550 )
-       #Breakpoint.setStopLevel( 99 )
+       #Breakpoint.setStopLevel( 100 )
         cell, editor = plugins.kwParseMain( **kw )
         cellName = 'arlet6502'
         if buildChip: cellName += '_harness'
@@ -124,12 +124,12 @@ def scriptMain ( **kw ):
         conf.cfg.anabatic.globalIterations   = 10
         conf.cfg.anabatic.gcellAspectRatio   = 2.0
         conf.cfg.katana.maxFlatEdgeOverflow  = 200
-        conf.cfg.katana.hTracksReservedMin   = 5
-        conf.cfg.katana.vTracksReservedMin   = 6
-        conf.cfg.katana.hTracksReservedLocal = 7
-        conf.cfg.katana.vTracksReservedLocal = 8
+        conf.cfg.katana.hTracksReservedMin   = 6
+        conf.cfg.katana.vTracksReservedMin   = 7
+        conf.cfg.katana.hTracksReservedLocal = 8
+        conf.cfg.katana.vTracksReservedLocal = 9
         conf.cfg.katana.globalRipupLimit     = 7
-        conf.cfg.katana.runRealignStage      = False
+        conf.cfg.katana.runRealignStage      = True
         conf.cfg.katana.dumpMeasures         = True
         conf.editor              = editor
         conf.ioPinsInTracks      = True

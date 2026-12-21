@@ -26,13 +26,10 @@ def scriptMain ( **kw ):
     global af, buildChip
     loadOpenROAD = False
     rvalue       = True
-    gaugeName    = None
     with overlay.CfgCache(priority=Cfg.Parameter.Priority.UserFile) as cfg:
         cfg.misc.verboseLevel1    = True
         cfg.misc.verboseLevel2    = True
-        cfg.misc.logMode          = True
-        cfg.anabatic.routingGauge = None   # Trigger disk loading.
-        gaugeName = cfg.anabatic.routingGauge
+        cfg.misc.logMode          = False
     try:
         #setTraceLevel( 540 )
         #Breakpoint.setStopLevel( 99 )

@@ -23,4 +23,10 @@ from coriolis.Hurricane import DebugSession
 # Pb @(423,568) M2.b
 # Sets in AnabaticEngine::_loadGrByNet().
 #DebugSession.addToTrace( katana.getCell().getNet( 'auto_ff_cc_721_flip_bits_71500_hfns_0' ))
-
+# <id:2095943 Horizontal abc_72121_new_n10967 Metal2 [531.445um 457um] ...> unrouted
+#
+#   Event 48541,3,145.145: &<id:2033051 Horizontal abc_72121_new_n10946 Metal2 [529.055um 452.5um] ...>
+#     --> 453.5
+#   Event 48555,0,145.136: &<id:2095943 Horizontal abc_72121_new_n10967 Metal2 [531.34um 457um] ...>
+DebugSession.addToTrace( katana.getCell().getNet( 'abc_72121_new_n10967' ))
+DebugSession.addToTrace( katana.getCell().getNet( 'abc_72121_new_n10946' ))
